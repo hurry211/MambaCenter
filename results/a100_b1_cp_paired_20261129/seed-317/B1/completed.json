@@ -1,0 +1,29 @@
+{
+  "seed": 317,
+  "arm": "B1",
+  "epoch": 15,
+  "metrics": {
+    "n_images": 548,
+    "n_dets": 274000,
+    "AP@100": 0.19794042256642047,
+    "AP50@100": 0.39662466872950675,
+    "AP75@100": 0.16947203220329018,
+    "AP@500": 0.19804249394823545,
+    "AP50@500": 0.3970095907718995,
+    "AP75@500": 0.16946794141640797,
+    "eval_seconds": 65.8
+  },
+  "initial_sha256": "790d7b747908fdbf249bf42d4a15ae6bd7a7b77d12d49777976b3c58e496b02f",
+  "checkpoint_sha256": "28eaa0e70bb8fcdb659c60757b1ecadca4f6d3762ff09dcd63f03bca181d2a33",
+  "predictions_sha256": "50245f565b7323496d795eb1e2b1abe2280fbef2b09e4ff6338ca7845e9a476d",
+  "updates": 6056,
+  "environment": {
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "torch": "2.11.0+cu130",
+    "params": 20531640,
+    "initial_sha256": "790d7b747908fdbf249bf42d4a15ae6bd7a7b77d12d49777976b3c58e496b02f",
+    "resumed_after_epoch": 0,
+    "cudnn_benchmark": false,
+    "tf32": true
+  }
+}

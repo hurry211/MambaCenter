@@ -1,0 +1,36 @@
+{
+  "identical_shared_state_tensors": 468,
+  "shared_horizontal_vertical_route_slices": [
+    "stage4.0.mixer.ssm.A_log",
+    "stage4.0.mixer.ssm.D",
+    "stage4.0.mixer.ssm.dt_bias",
+    "stage4.0.mixer.ssm.dt_proj",
+    "stage4.0.mixer.ssm.x_proj",
+    "stage4.1.mixer.ssm.A_log",
+    "stage4.1.mixer.ssm.D",
+    "stage4.1.mixer.ssm.dt_bias",
+    "stage4.1.mixer.ssm.dt_proj",
+    "stage4.1.mixer.ssm.x_proj"
+  ],
+  "cp_specific_state_tensors": [
+    "stage4.0.mixer.alpha",
+    "stage4.0.mixer.prio.A_log",
+    "stage4.0.mixer.prio.D",
+    "stage4.0.mixer.prio.dt_bias",
+    "stage4.0.mixer.prio.dt_proj",
+    "stage4.0.mixer.prio.x_proj",
+    "stage4.0.mixer.prio_gate",
+    "stage4.1.mixer.alpha",
+    "stage4.1.mixer.prio.A_log",
+    "stage4.1.mixer.prio.D",
+    "stage4.1.mixer.prio.dt_bias",
+    "stage4.1.mixer.prio.dt_proj",
+    "stage4.1.mixer.prio.x_proj",
+    "stage4.1.mixer.prio_gate"
+  ],
+  "seed": 317,
+  "files": {
+    "B1": "790d7b747908fdbf249bf42d4a15ae6bd7a7b77d12d49777976b3c58e496b02f",
+    "CP": "6a3aec305deeb0580b90db16e19ba52323b424a4e9dfc4a6915dba38d7df3d15"
+  }
+}
