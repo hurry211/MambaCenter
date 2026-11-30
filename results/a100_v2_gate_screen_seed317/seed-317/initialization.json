@@ -1,0 +1,362 @@
+{
+  "seed": 317,
+  "files": {
+    "M0": "d4c285295c0918b0f34417f32809813bb13a872c7f349c98b78e40949762a80e",
+    "M1": "fce5efd104c8a848c52604adcfcbe0d55dda5d0e9d47442c84bca9bcaf9d92af",
+    "M2": "541648adcac873c00bb7418359314aee1ed39d3f4e5f96d3a9b4e526f5cf4f00",
+    "M3": "6e3539673298bab1d895d587e783ec08fce1de9fc497d81bf5b4c253d8cb9c0f",
+    "M4": "21e2d15f22baf0be1f698c271c0fe92771d1c7dc7f1be5befae4493e3b85c0a9",
+    "M6": "59d5569a7d1d31eb26f463c560f0918a8b85ad7cf50594ef6e9ee31bfb8543c5"
+  },
+  "configs": {
+    "M0": {
+      "dataset": "visdrone",
+      "seed": 317,
+      "input_res": 960,
+      "head_conv": 256,
+      "train": {
+        "batch_size": 8,
+        "lr": 6.25e-05,
+        "new_lr_mult": 5,
+        "lr_step": [
+          90,
+          120
+        ],
+        "epochs": 15,
+        "warmup_iters": 500,
+        "amp": "fp16",
+        "num_workers": 2,
+        "log_interval": 50,
+        "clip_grad": null,
+        "accum_steps": 2
+      },
+      "loss": {
+        "hm_weight": 1,
+        "wh_weight": 0.1,
+        "off_weight": 1,
+        "coarse_weight": 0.5
+      },
+      "eval": {
+        "K": 500,
+        "max_dets": [
+          100,
+          500
+        ],
+        "interval": 1,
+        "batch_size": 4,
+        "workers": 2
+      },
+      "name": "v2_M0",
+      "arch": "dlacp_34",
+      "model": {
+        "addon": {
+          "depth8": 2,
+          "depth4": 2,
+          "expand8": 2,
+          "expand4": 1,
+          "mlp_ratio": 4.0,
+          "d_state": 16,
+          "checkpoint": true,
+          "micro_batch": 4,
+          "gate_mode": "M0",
+          "backend": "cuda"
+        },
+        "cp": {
+          "use_cp_block": false
+        }
+      }
+    },
+    "M1": {
+      "dataset": "visdrone",
+      "seed": 317,
+      "input_res": 960,
+      "head_conv": 256,
+      "train": {
+        "batch_size": 8,
+        "lr": 6.25e-05,
+        "new_lr_mult": 5,
+        "lr_step": [
+          90,
+          120
+        ],
+        "epochs": 15,
+        "warmup_iters": 500,
+        "amp": "fp16",
+        "num_workers": 2,
+        "log_interval": 50,
+        "clip_grad": null,
+        "accum_steps": 2
+      },
+      "loss": {
+        "hm_weight": 1,
+        "wh_weight": 0.1,
+        "off_weight": 1,
+        "coarse_weight": 0.5
+      },
+      "eval": {
+        "K": 500,
+        "max_dets": [
+          100,
+          500
+        ],
+        "interval": 1,
+        "batch_size": 4,
+        "workers": 2
+      },
+      "name": "v2_M1",
+      "arch": "dlacp_34",
+      "model": {
+        "addon": {
+          "depth8": 2,
+          "depth4": 2,
+          "expand8": 2,
+          "expand4": 1,
+          "mlp_ratio": 4.0,
+          "d_state": 16,
+          "checkpoint": true,
+          "micro_batch": 4,
+          "gate_mode": "M1",
+          "backend": "cuda"
+        },
+        "cp": {
+          "use_cp_block": false
+        }
+      }
+    },
+    "M2": {
+      "dataset": "visdrone",
+      "seed": 317,
+      "input_res": 960,
+      "head_conv": 256,
+      "train": {
+        "batch_size": 8,
+        "lr": 6.25e-05,
+        "new_lr_mult": 5,
+        "lr_step": [
+          90,
+          120
+        ],
+        "epochs": 15,
+        "warmup_iters": 500,
+        "amp": "fp16",
+        "num_workers": 2,
+        "log_interval": 50,
+        "clip_grad": null,
+        "accum_steps": 2
+      },
+      "loss": {
+        "hm_weight": 1,
+        "wh_weight": 0.1,
+        "off_weight": 1,
+        "coarse_weight": 0.5
+      },
+      "eval": {
+        "K": 500,
+        "max_dets": [
+          100,
+          500
+        ],
+        "interval": 1,
+        "batch_size": 4,
+        "workers": 2
+      },
+      "name": "v2_M2",
+      "arch": "dlacp_34",
+      "model": {
+        "addon": {
+          "depth8": 2,
+          "depth4": 2,
+          "expand8": 2,
+          "expand4": 1,
+          "mlp_ratio": 4.0,
+          "d_state": 16,
+          "checkpoint": true,
+          "micro_batch": 4,
+          "gate_mode": "M2",
+          "backend": "cuda"
+        },
+        "cp": {
+          "use_cp_block": false
+        }
+      }
+    },
+    "M3": {
+      "dataset": "visdrone",
+      "seed": 317,
+      "input_res": 960,
+      "head_conv": 256,
+      "train": {
+        "batch_size": 8,
+        "lr": 6.25e-05,
+        "new_lr_mult": 5,
+        "lr_step": [
+          90,
+          120
+        ],
+        "epochs": 15,
+        "warmup_iters": 500,
+        "amp": "fp16",
+        "num_workers": 2,
+        "log_interval": 50,
+        "clip_grad": null,
+        "accum_steps": 2
+      },
+      "loss": {
+        "hm_weight": 1,
+        "wh_weight": 0.1,
+        "off_weight": 1,
+        "coarse_weight": 0.5
+      },
+      "eval": {
+        "K": 500,
+        "max_dets": [
+          100,
+          500
+        ],
+        "interval": 1,
+        "batch_size": 4,
+        "workers": 2
+      },
+      "name": "v2_M3",
+      "arch": "dlacp_34",
+      "model": {
+        "addon": {
+          "depth8": 2,
+          "depth4": 2,
+          "expand8": 2,
+          "expand4": 1,
+          "mlp_ratio": 4.0,
+          "d_state": 16,
+          "checkpoint": true,
+          "micro_batch": 4,
+          "gate_mode": "M3",
+          "backend": "cuda"
+        },
+        "cp": {
+          "use_cp_block": false
+        }
+      }
+    },
+    "M4": {
+      "dataset": "visdrone",
+      "seed": 317,
+      "input_res": 960,
+      "head_conv": 256,
+      "train": {
+        "batch_size": 8,
+        "lr": 6.25e-05,
+        "new_lr_mult": 5,
+        "lr_step": [
+          90,
+          120
+        ],
+        "epochs": 15,
+        "warmup_iters": 500,
+        "amp": "fp16",
+        "num_workers": 2,
+        "log_interval": 50,
+        "clip_grad": null,
+        "accum_steps": 2
+      },
+      "loss": {
+        "hm_weight": 1,
+        "wh_weight": 0.1,
+        "off_weight": 1,
+        "coarse_weight": 0.5
+      },
+      "eval": {
+        "K": 500,
+        "max_dets": [
+          100,
+          500
+        ],
+        "interval": 1,
+        "batch_size": 4,
+        "workers": 2
+      },
+      "name": "v2_M4",
+      "arch": "dlacp_34",
+      "model": {
+        "addon": {
+          "depth8": 2,
+          "depth4": 2,
+          "expand8": 2,
+          "expand4": 1,
+          "mlp_ratio": 4.0,
+          "d_state": 16,
+          "checkpoint": true,
+          "micro_batch": 4,
+          "gate_mode": "M4",
+          "backend": "cuda"
+        },
+        "cp": {
+          "use_cp_block": false
+        }
+      }
+    },
+    "M6": {
+      "dataset": "visdrone",
+      "seed": 317,
+      "input_res": 960,
+      "head_conv": 256,
+      "train": {
+        "batch_size": 8,
+        "lr": 6.25e-05,
+        "new_lr_mult": 5,
+        "lr_step": [
+          90,
+          120
+        ],
+        "epochs": 15,
+        "warmup_iters": 500,
+        "amp": "fp16",
+        "num_workers": 2,
+        "log_interval": 50,
+        "clip_grad": null,
+        "accum_steps": 2
+      },
+      "loss": {
+        "hm_weight": 1,
+        "wh_weight": 0.1,
+        "off_weight": 1,
+        "coarse_weight": 0.5
+      },
+      "eval": {
+        "K": 500,
+        "max_dets": [
+          100,
+          500
+        ],
+        "interval": 1,
+        "batch_size": 4,
+        "workers": 2
+      },
+      "name": "v2_M6",
+      "arch": "dlacp_34",
+      "model": {
+        "addon": {
+          "depth8": 2,
+          "depth4": 2,
+          "expand8": 2,
+          "expand4": 1,
+          "mlp_ratio": 4.0,
+          "d_state": 16,
+          "checkpoint": true,
+          "micro_batch": 4,
+          "gate_mode": "M6",
+          "backend": "cuda"
+        },
+        "cp": {
+          "use_cp_block": false
+        }
+      }
+    }
+  },
+  "shared_state_tensors": 482,
+  "gate_names": [
+    "stage4.0.mixer.gate.bias",
+    "stage4.0.mixer.gate.weight",
+    "stage4.1.mixer.gate.bias",
+    "stage4.1.mixer.gate.weight"
+  ]
+}

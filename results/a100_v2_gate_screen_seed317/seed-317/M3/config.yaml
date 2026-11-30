@@ -1,0 +1,47 @@
+dataset: visdrone
+seed: 317
+input_res: 960
+head_conv: 256
+train:
+  batch_size: 8
+  lr: 6.25e-05
+  new_lr_mult: 5
+  lr_step:
+  - 90
+  - 120
+  epochs: 15
+  warmup_iters: 500
+  amp: fp16
+  num_workers: 2
+  log_interval: 50
+  clip_grad: null
+  accum_steps: 2
+loss:
+  hm_weight: 1
+  wh_weight: 0.1
+  off_weight: 1
+  coarse_weight: 0.5
+eval:
+  K: 500
+  max_dets:
+  - 100
+  - 500
+  interval: 1
+  batch_size: 4
+  workers: 2
+name: v2_M3
+arch: dlacp_34
+model:
+  addon:
+    depth8: 2
+    depth4: 2
+    expand8: 2
+    expand4: 1
+    mlp_ratio: 4.0
+    d_state: 16
+    checkpoint: true
+    micro_batch: 4
+    gate_mode: M3
+    backend: cuda
+  cp:
+    use_cp_block: false

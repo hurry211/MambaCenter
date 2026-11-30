@@ -1,0 +1,56 @@
+{
+  "seed": 317,
+  "arms_in_order": [
+    "M1",
+    "M3",
+    "M6"
+  ],
+  "epochs": 15,
+  "training_images_per_epoch": 6464,
+  "training_split": {
+    "n_images": 6471,
+    "n_annotations": 343204,
+    "sha256": "f0a65c7ed3356b37081933e02a970c3b25a13b0b2a6045751106261b888b1c8d"
+  },
+  "validation_split": {
+    "n_images": 548,
+    "n_annotations": 38759,
+    "sha256": "f8aa2e68c27343d0931e0feeda0157ee6b23816199250af0d861a7d15475b4a8"
+  },
+  "primary": "AP@500",
+  "secondary": [
+    "APs@100",
+    "APs@500",
+    "AP50@500",
+    "AP75@500"
+  ],
+  "confirmatory_repeat_needed": true,
+  "source": {
+    "git_commit": "6be984e0684a8cf7830369fdb9d783c46b784f2d",
+    "sha256_lf": {
+      "src/mambacenter/addon.py": "9a1cc0ac2c4ae8aa2f5cf7c4fcca0ed28b38e1326621b518e749272f9dd627bc",
+      "src/mambacenter/decoupled_ssm.py": "e3a40ef55b977e002591a9fadc0080fc75f9001a172b5fc6e762be0e317323fd",
+      "src/mambacenter/scan.py": "4bb03e741d807dc517ff16fb9cd1cfc983050e694daf2ced7179960baa1ecd30",
+      "src/mambacenter/vss.py": "7bc00132d4657f0781cbbc8d13bfd1f177eaa8f1da0d01c27bf711e7b99eb2bb",
+      "src/tools/v2_matrix.py": "89dbde5421baa4c8a03107d8a4ca2d5f52c22bf94550142b72241d6f5e2e898e",
+      "src/tools/train.py": "6011dd5e99a80b3c143cdee155e6d62267d4cc034c63e177a4937e919e6f6dcb",
+      "src/tools/evaluate.py": "184aa70e7f27c7430ea0ae46763ce44ee60b07c87895ebb68ce56cb5f4427dcf",
+      "src/configs/_base.yaml": "03079589f51e14c02aac838b5648a27e65cebf5dc64072d73751eb4e67a58f29",
+      "src/configs/addon_vss.yaml": "0b096b4e2e706262d10d98df382f796048f2cdad1e2cdb447739617f27685341",
+      "src/configs/addon_cp_b1.yaml": "b6a5b6905dadba4820b8e1760c1248d0593112e69ad76bf3b95ce3e97bda8ef1",
+      "src/configs/kaggle_addon_cp_b1.yaml": "a87df35cf9a4db3450d6afe7e897cf6ec2db71709785f33a22f3646d2bcbdfc9",
+      "paired.py": "3a400b9dab0e0d8fda63b41dc541e8d8e4e60cfa41651a7cc7b2469a8a6aba94",
+      "run-formal-seed317.sh": "b95aaab9a5b3b02b124c7df402dc043f6e72538ac63575585f8294641c6510aa",
+      "verify-formal-v2.py": "2418f63e93a08dd057ae07afabf1af9f7a99adfbaebc0441738a1754f2f8328d",
+      "compare_predictions.py": "1647924f40ab5898cacfca80c5e2e1880121903419248dd67572c899887c582e"
+    }
+  },
+  "reused_smoke_initialization": {
+    "M0": "d4c285295c0918b0f34417f32809813bb13a872c7f349c98b78e40949762a80e",
+    "M1": "fce5efd104c8a848c52604adcfcbe0d55dda5d0e9d47442c84bca9bcaf9d92af",
+    "M2": "541648adcac873c00bb7418359314aee1ed39d3f4e5f96d3a9b4e526f5cf4f00",
+    "M3": "6e3539673298bab1d895d587e783ec08fce1de9fc497d81bf5b4c253d8cb9c0f",
+    "M4": "21e2d15f22baf0be1f698c271c0fe92771d1c7dc7f1be5befae4493e3b85c0a9",
+    "M6": "59d5569a7d1d31eb26f463c560f0918a8b85ad7cf50594ef6e9ee31bfb8543c5"
+  }
+}

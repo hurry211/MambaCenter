@@ -1,0 +1,31 @@
+{
+  "seed": 317,
+  "arm": "M3",
+  "epoch": 15,
+  "metrics": {
+    "n_images": 548,
+    "n_dets": 274000,
+    "AP@100": 0.19092226353061414,
+    "AP50@100": 0.389535921381831,
+    "AP75@100": 0.16367159443560694,
+    "AP@500": 0.19107263161461507,
+    "AP50@500": 0.39032526530900247,
+    "AP75@500": 0.1636750611914216,
+    "eval_seconds": 76.1
+  },
+  "initial_sha256": "6e3539673298bab1d895d587e783ec08fce1de9fc497d81bf5b4c253d8cb9c0f",
+  "checkpoint_sha256": "a0c4faed9e206d82a045fa0067c60bd0ce5cea03cce164fb458f6f5f611aad9a",
+  "predictions_sha256": "f14f759190204e84c8fd0ad8f4f77278ef8e0cbc51ec230b9d86b51424d99201",
+  "updates": 6056,
+  "environment": {
+    "node": "iscashpc-X7340A0",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "uuid": "GPU-0aa9aee9-9731-1868-1f13-e94971db1e66",
+    "torch": "2.11.0+cu130",
+    "params": 20531904,
+    "initial_sha256": "6e3539673298bab1d895d587e783ec08fce1de9fc497d81bf5b4c253d8cb9c0f",
+    "resumed_after_epoch": 0,
+    "cudnn_benchmark": false,
+    "tf32": true
+  }
+}

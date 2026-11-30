@@ -1,0 +1,2 @@
+name, memory.total [MiB], memory.free [MiB], utilization.gpu [%]
+NVIDIA A100-PCIE-40GB, 40960 MiB, 34349 MiB, 36 %
