@@ -1,0 +1,30 @@
+{
+  "s4d": {
+    "changed_shared_tensors": 20,
+    "init_output_max_difference": 0.042694091796875,
+    "amp_loss": 2.055609703063965,
+    "gate_and_dpi_gradients": 0,
+    "peak_alloc_gib": 0.5353498458862305
+  },
+  "coupled": {
+    "changed_shared_tensors": 0,
+    "init_output_max_difference": 0.00054931640625,
+    "amp_loss": 2.0587751865386963,
+    "gate_and_dpi_gradients": 9,
+    "peak_alloc_gib": 0.5942940711975098
+  },
+  "write": {
+    "changed_shared_tensors": 0,
+    "init_output_max_difference": 0.00054931640625,
+    "amp_loss": 2.0587751865386963,
+    "gate_and_dpi_gradients": 9,
+    "peak_alloc_gib": 0.6989054679870605
+  },
+  "full": {
+    "changed_shared_tensors": 0,
+    "init_output_max_difference": 0.00054931640625,
+    "amp_loss": 2.0587751865386963,
+    "gate_and_dpi_gradients": 15,
+    "peak_alloc_gib": 0.8135395050048828
+  }
+}

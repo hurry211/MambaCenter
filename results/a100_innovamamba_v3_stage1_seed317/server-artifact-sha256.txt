@@ -1,0 +1,5 @@
+aa450f15947a68b8be4238e230f85ada7382c6a1cbe4d96a59fc28c1a401f548  original-s317/train/weights/final_fp32.pt
+d677026074364a22d20db47421e3eb91431ba3fb19f681dae4a648c58ee7a26a  s4d-s317/train/weights/final_fp32.pt
+0b42a9007b79bb81c6bd864f8fe41f4af15f01613acd47b2a626a92ba218cdb4  coupled-s317/train/weights/final_fp32.pt
+aa5ceb523235876e24388190c75629cd21be8be7e481ad40ff3e8dad0001d57a  write-s317/train/weights/final_fp32.pt
+adb0bd50de8783e6b09f74297500ecf03d937b2a7cde6b8bb708f6597547e956  full-s317/train/weights/final_fp32.pt

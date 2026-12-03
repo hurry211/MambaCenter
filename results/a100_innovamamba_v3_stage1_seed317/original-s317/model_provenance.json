@@ -1,0 +1,13 @@
+{
+  "model": "official Mamba-YOLO-B, default width0.50",
+  "nc": 10,
+  "params": 21800910,
+  "official_B_width": 0.5,
+  "width": 0.5,
+  "official_B_visdrone_params": 21800910,
+  "source_commit": "51f7be9bd5ab907b6f7d2c91bb71ca5a4be063aa",
+  "initialization": "official from scratch",
+  "warning": "Equal-epoch comparison is not identical pretraining or optimization.",
+  "scan": "official selective_scan_cuda_core, sm120",
+  "torch": "2.11.0+cu130"
+}
